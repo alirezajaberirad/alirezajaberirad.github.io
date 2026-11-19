@@ -136,4 +136,4 @@ function showPres(src, alt) {
 </ul>
 </div>
 
-<p style="margin-top: 1.5em;"><a href="/files/Alireza_Jaberi_Rad_CV.pdf" style="font-weight: 600;">Full CV →</a></p>
+<p style="margin-top: 1.5em;"><a href="/files/Alireza_Jaberi_Rad_CV.pdf" style="font-weight: 600;">Access CV →</a></p>
