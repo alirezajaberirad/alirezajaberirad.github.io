@@ -42,6 +42,7 @@ Research Interests: **Efficient AI, Hardware-Software Co-Design, NLP, AI for Sci
 
 <h2 id="news" style="margin-bottom: 0.3em;">News</h2>
 <div id="news-list" class="two-col-list">
+  <div class="two-col-row news-item"><div class="two-col-left">December 2026</div><div class="two-col-right">Our Nature Materials paper is published now! <a href="https://doi.org/10.1038/s41563-026-02815-z" class="pub-badge">access here</a></div></div>
   <div class="two-col-row news-item"><div class="two-col-left">November 2026</div><div class="two-col-right">My AIS inside front cover feature is published now! <a href="https://advanced.onlinelibrary.wiley.com/doi/epdf/10.1002/aisy.70604" class="pub-badge">access here</a></div></div>
   <div class="two-col-row news-item"><div class="two-col-left">October 2026</div><div class="two-col-right">Our Neuromorphic Temporal Computing paper accepted at Nature Materials!</div></div>
   <div class="two-col-row news-item"><div class="two-col-left">September 2026</div><div class="two-col-right">Our Science Advances paper is published now! <a href="https://www.science.org/doi/10.1126/sciadv.aeg7153" class="pub-badge">access here</a></div></div>
